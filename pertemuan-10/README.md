@@ -8,6 +8,13 @@ Identitas Mahasiswa
 - Mata Kuliah: Struktur Data
 - Dosen Pengampu:ABDUL AZIZ M.Kom
 Analisis 1 — In-Order Traversal
+
+
+## Dokumentasi Hasil Praktikum
+Tangkapan layar (screenshot) hasil eksekusi program dan unittest.
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 Pertanyaan:
 
 Mengapa operasi inorder_traversal() pada struktur Binary Search Tree selalu menghasilkan urutan elemen dari kecil ke besar (ascending), terlepas dari bagaimana urutan data tersebut pertama kali disisipkan?
