@@ -1,4 +1,7 @@
+<<<<<<< HEAD
 
+=======
+>>>>>>> 006d1061c1a9e445a280b8717eb06e4e27633714
 class QueueNode:
     """Simpul internal untuk antrean BFS."""
 
@@ -56,4 +59,8 @@ queue.enqueue(30)
 
 print("Data pertama:", queue.dequeue())
 print("Data kedua:", queue.dequeue())
+<<<<<<< HEAD
 print("Jumlah data tersisa:", queue.size())
+=======
+print("Jumlah data tersisa:", queue.size())
+>>>>>>> 006d1061c1a9e445a280b8717eb06e4e27633714

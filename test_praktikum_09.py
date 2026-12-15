@@ -1,3 +1,4 @@
+
 import unittest
 
 from praktikum_09 import (
@@ -63,4 +64,8 @@ class TestBinaryTree(unittest.TestCase):
 
 
 if __name__ == '__main__':
+<<<<<<< HEAD
     unittest.main(verbosity=2)
+=======
+    unittest.main(verbosity=2)
+>>>>>>> 006d1061c1a9e445a280b8717eb06e4e27633714
